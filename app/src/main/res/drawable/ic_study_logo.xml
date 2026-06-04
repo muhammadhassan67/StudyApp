@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Background Circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,10 A50,50 0 1,1 59.9,10 Z"/>
+
+    <!-- Book Shape -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M35,35 L60,28 L85,35 L85,82 L60,75 L35,82 Z"/>
+
+    <!-- Book Line -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,28 L60,75"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFF"/>
+
+    <!-- Star -->
+    <path
+        android:fillColor="#FFA500"
+        android:pathData="M60,88 L62,94 L68,94 L63,98 L65,104 L60,100 L55,104 L57,98 L52,94 L58,94 Z"/>
+
+</vector>

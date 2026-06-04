@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="golden">#FFD700</color>
+    <color name="golden_dark">#FFA500</color>
+    <color name="light_yellow">#FFFDE7</color>
+    <color name="light_yellow2">#FFF9C4</color>
+    <color name="yellow_accent">#FFECB3</color>
+
+    <!-- Text Colors -->
+    <color name="text_dark">#1A1A1A</color>
+    <color name="text_medium">#5D4037</color>
+    <color name="text_light">#8D6E63</color>
+
+    <!-- Background Colors -->
+    <color name="bg_main">#FFFDF0</color>
+    <color name="bg_card">#FFFFFF</color>
+
+    <!-- Status Bar -->
+    <color name="status_bar">#FFC107</color>
+
+    <!-- Splash -->
+    <color name="splash_bg">#FFD700</color>
+
+    <!-- Dark Mode Colors -->
+    <color name="dark_bg">#121212</color>
+    <color name="dark_surface">#1E1E1E</color>
+    <color name="dark_card">#2C2C2C</color>
+    <color name="dark_text">#F5F5F5</color>
+    <color name="dark_text_secondary">#BDBDBD</color>
+</resources>

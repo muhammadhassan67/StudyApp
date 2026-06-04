@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">StudyApp</string>
+    <string name="tagline">Learn Smart. Study Hard.</string>
+    <string name="subjects">My Subjects</string>
+    <string name="notes">My Notes</string>
+    <string name="quiz">Quiz Zone</string>
+    <string name="progress">My Progress</string>
+    <string name="welcome">Welcome Back!</string>
+    <string name="start_learning">Start Learning</string>
+    <string name="mad_subject">Mobile App Development</string>
+</resources>

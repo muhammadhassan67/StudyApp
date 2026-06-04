@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_main">#121212</color>
+    <color name="bg_card">#1E1E1E</color>
+    <color name="white">#1E1E1E</color>
+    <color name="text_dark">#F5F5F5</color>
+    <color name="text_light">#BDBDBD</color>
+    <color name="light_yellow">#2C2C2C</color>
+    <color name="light_yellow2">#333333</color>
+    <color name="yellow_accent">#2A2A2A</color>
+    <color name="status_bar">#1E1E1E</color>
+</resources>
